@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 // ⚠️  Replace YOUR_FORMSPREE_ID with your actual Formspree form ID
 // Sign up free at https://formspree.io — create a form and copy its ID
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORMSPREE_ID'
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xeebapyn'
 
 const COMPANY_SIZES = [
   '1–10 employees',
